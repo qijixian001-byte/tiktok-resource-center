@@ -1,1 +1,66 @@
-{"source":"PDF extracted and TOC page ranges verified","status":"toc-map-only","file":"/mnt/data/files/TikTok跨境实战手册(去引流版)_2.pdf"}
+{
+  "title": "TikTok跨境实战手册（去引流版）",
+  "source": "用户上传的原始PDF，已完成本地文本提取与目录核对",
+  "source_pdf_pages": 890,
+  "extracted_text_lines": 28377,
+  "table_of_contents_articles": 88,
+  "sections": [
+    {
+      "id": "01",
+      "title": "认知基础",
+      "articles": 6
+    },
+    {
+      "id": "02",
+      "title": "东南亚市场",
+      "articles": 15
+    },
+    {
+      "id": "03",
+      "title": "欧美与拉美市场",
+      "articles": 10
+    },
+    {
+      "id": "04",
+      "title": "选品",
+      "articles": 4
+    },
+    {
+      "id": "05",
+      "title": "达人营销",
+      "articles": 6
+    },
+    {
+      "id": "06",
+      "title": "广告投放",
+      "articles": 2
+    },
+    {
+      "id": "07",
+      "title": "内容创作",
+      "articles": 6
+    },
+    {
+      "id": "08",
+      "title": "实操技巧",
+      "articles": 6
+    },
+    {
+      "id": "09",
+      "title": "跨境经验与避坑",
+      "articles": 8
+    },
+    {
+      "id": "10",
+      "title": "尹晨专栏",
+      "articles": 20
+    },
+    {
+      "id": "11",
+      "title": "尹晨自述",
+      "articles": 5
+    }
+  ],
+  "status": "目录与页码已核对；88篇正文尚未全部整理发布",
+  "notice": "此文件记录手册的审计状态与专题结构，不代表88篇正文已经录入。文章内容需逐篇依据对应原文整理。"
+}
