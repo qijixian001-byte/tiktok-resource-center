@@ -1,17 +1,8 @@
 {
-  "name": "TikTok Resource Center",
-  "name_zh": "TikTok 跨境资源中心",
-  "visibility": "public",
-  "pricing": "free",
-  "membership_required": false,
-  "categories": [
-    {"id":"knowledge","title":"干货知识","path":"knowledge/"},
-    {"id":"tools","title":"实用工具","path":"tools/"},
-    {"id":"resources","title":"资源导航","path":"resources/"},
-    {"id":"markets","title":"全球市场","path":"markets/"},
-    {"id":"updates","title":"政策资讯","path":"updates/"},
-    {"id":"creative","title":"素材资源","path":"creative/"},
-    {"id":"downloads","title":"文件模板","path":"downloads/"},
-    {"id":"ecosystem","title":"服务生态","path":"ecosystem/"}
-  ]
+ "name":"TikTok Resource Center",
+ "name_zh":"TikTok 跨境资源中心",
+ "design":{"layout":"hybrid","theme":"minimal-light","accent":"#07838a"},
+ "access":{"visibility":"public","pricing":"free","membership_required":false},
+ "resource_data":"data/resources.json",
+ "categories":[{"id":"knowledge","title":"干货知识","path":"knowledge/"},{"id":"tools","title":"实用工具","path":"tools/"},{"id":"resources","title":"资源导航","path":"resources/"},{"id":"markets","title":"全球市场","path":"markets/"},{"id":"updates","title":"政策资讯","path":"updates/"},{"id":"creative","title":"素材资源","path":"creative/"},{"id":"downloads","title":"文件模板","path":"downloads/"},{"id":"ecosystem","title":"服务生态","path":"ecosystem/"}]
 }
