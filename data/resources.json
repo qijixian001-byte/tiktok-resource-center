@@ -1,1 +1,25 @@
-{"schema_version":1,"last_updated":null,"resources":[]}
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-02",
+  "resources": [
+    {
+      "id": "roi-calculator",
+      "title": "TikTok Shop 保本 ROI 计算器",
+      "description": "测算客单价、平台扣点、物流成本、达人佣金、签收率及保本 ROI，附东南亚运费参考与官方规则入口。",
+      "category": "tools",
+      "category_label": "实用工具",
+      "tags": [
+        "ROI",
+        "GMV Max",
+        "利润计算",
+        "广告投放",
+        "平台扣点",
+        "东南亚"
+      ],
+      "market": "东南亚",
+      "url": "tools/roi/",
+      "status": "published",
+      "featured": true
+    }
+  ]
+}
