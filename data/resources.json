@@ -23,8 +23,8 @@
     },
     {
       "id": "handbook-index",
-      "title": "TikTok 运营干货知识库",
-      "description": "按新手入门、选品运营、达人营销、广告投放、素材创作、全球市场和案例复盘组织知识内容。",
+      "title": "TikTok 跨境实战手册",
+      "description": "一份独立完整知识源：11 个原始专题、88 篇文章目录及首批阅读笔记。",
       "category": "knowledge",
       "category_label": "干货知识",
       "tags": [
@@ -36,7 +36,7 @@
         "达人建联",
         "选品"
       ],
-      "url": "knowledge/",
+      "url": "knowledge/handbook/",
       "status": "published",
       "featured": true
     },
@@ -1478,7 +1478,7 @@
     },
     {
       "id": "handbook-collection",
-      "title": "TikTok 跨境实战手册（专题资料集）",
+      "title": "TikTok 跨境实战手册（完整知识源）",
       "description": "干货知识库中的一份专题手册：11 个专题、88 篇文章目录及首批阅读笔记。",
       "category": "knowledge",
       "category_label": "专题资料集",
