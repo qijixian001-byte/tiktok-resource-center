@@ -20,6 +20,1447 @@
       "url": "tools/roi/",
       "status": "published",
       "featured": true
+    },
+    {
+      "id": "handbook-index",
+      "title": "TikTok 跨境实战手册 · 知识目录",
+      "description": "11 个专题，88 篇文章目录，覆盖入门、市场、选品、达人、投放及内容运营。当前为目录索引。",
+      "category": "knowledge",
+      "category_label": "干货知识",
+      "tags": [
+        "TikTok Shop",
+        "跨境",
+        "手册",
+        "教程",
+        "知识库"
+      ],
+      "url": "knowledge/",
+      "status": "published",
+      "featured": true
+    },
+    {
+      "id": "handbook-6",
+      "title": "TikTok 跨境电商新手老板破局指南万字长文",
+      "description": "《TikTok 跨境实战手册》· 入门认知 · 原书第 6 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "入门认知",
+        "认知基础，TikTok 必懂的商业认知",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-6",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-13",
+      "title": "国内电商转型跨境的破局之路",
+      "description": "《TikTok 跨境实战手册》· 入门认知 · 原书第 13 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "入门认知",
+        "认知基础，TikTok 必懂的商业认知",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-13",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-31",
+      "title": "万字长文，TikTok 下半场：别带着“品牌梦”去送死",
+      "description": "《TikTok 跨境实战手册》· 入门认知 · 原书第 31 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "入门认知",
+        "认知基础，TikTok 必懂的商业认知",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-31",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-54",
+      "title": "TK 先锋玩家吐血写给跨境入局者的一封信！",
+      "description": "《TikTok 跨境实战手册》· 入门认知 · 原书第 54 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "入门认知",
+        "认知基础，TikTok 必懂的商业认知",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-54",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-66",
+      "title": "跨境电商的真实盈利现状，我访谈了 50 个成熟团队的答案！",
+      "description": "《TikTok 跨境实战手册》· 入门认知 · 原书第 66 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "入门认知",
+        "认知基础，TikTok 必懂的商业认知",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-66",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-73",
+      "title": "在 TikTok 单一渠道，短期内很难建立品牌",
+      "description": "《TikTok 跨境实战手册》· 入门认知 · 原书第 73 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "入门认知",
+        "认知基础，TikTok 必懂的商业认知",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-73",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-76",
+      "title": "TikTok 印尼电商方法论",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 76 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-76",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-92",
+      "title": "12190 字，深度拆解印尼跨境与创业机会！",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 92 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-92",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-111",
+      "title": "不知道这些，在印尼你要损失几千万！！！",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 111 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-111",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-113",
+      "title": "你让我去印尼带团队，我却娶了四个老婆",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 113 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-113",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-122",
+      "title": "TikTok 泰国电商方法论",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 122 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-122",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-144",
+      "title": "万字长文：泰国 TikTok 全链路破局指南",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 144 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-144",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-159",
+      "title": "万字长文，泰国 Tiktok 掘金与避坑指南！",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 159 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-159",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-176",
+      "title": "TikTok 马来西亚电商方法论",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 176 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-176",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-194",
+      "title": "想亏钱，就去马来西亚做跨境吧！",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 194 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-194",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-210",
+      "title": "马来西亚市场碎碎念",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 210 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-210",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-215",
+      "title": "马来西亚市场入局之不同的卖家类型的个人建议（小白、新手、准大卖）",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 215 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-215",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-221",
+      "title": "TikTok 跨境败战越南，重生之我在当地取了越南姑娘！",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 221 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-221",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-235",
+      "title": "七年东南亚跨境老炮，亲诉跨境电商真相！",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 235 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-235",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-248",
+      "title": "国内电商卷出天际，东南亚出海大有可为！",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 248 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-248",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-264",
+      "title": "在东南亚看清需求：我的数据体感，和一点“热度幻觉”",
+      "description": "《TikTok 跨境实战手册》· 东南亚市场 · 原书第 264 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "东南亚市场",
+        "国家选择，东南亚市场实战方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-264",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-268",
+      "title": "美区 TikTok 新手入局全攻略",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 268 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-268",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-283",
+      "title": "史上最全最干，新手入局 Tiktok 长文！",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 283 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-283",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-294",
+      "title": "TikTok 欧美电商实战指南",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 294 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-294",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-309",
+      "title": "从美国到欧洲、从 TTS 到独立站跨境破局",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 309 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-309",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-332",
+      "title": "TikTok 墨西哥电商方法论",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 332 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-332",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-355",
+      "title": "TikTok 拉美跨境电商破局指南",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 355 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-355",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-367",
+      "title": "对于墨西哥这个国家，跨境破局的一些总结",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 367 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-367",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-370",
+      "title": "入局墨西哥，有哪些基本问题、资质认证要解决?",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 370 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-370",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-381",
+      "title": "TikTok 巴西电商方法论",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 381 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-381",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-397",
+      "title": "家人们谁懂啊！做巴西跨境，还没开卖，200 万货海上被偷!",
+      "description": "《TikTok 跨境实战手册》· 欧美与拉美 · 原书第 397 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "欧美与拉美",
+        "国家选择，欧美与拉美市场方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-397",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-404",
+      "title": "TikTok 东南亚选品与内容方法论",
+      "description": "《TikTok 跨境实战手册》· 选品运营 · 原书第 404 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "选品运营",
+        "选品篇，TikTok 跨境选品方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-404",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-431",
+      "title": "【TikTok 选品心得】不会用工具辅助选品的看这篇就够了！",
+      "description": "《TikTok 跨境实战手册》· 选品运营 · 原书第 431 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "选品运营",
+        "选品篇，TikTok 跨境选品方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-431",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-435",
+      "title": "只有老跨境人才知道的四大选品渠道",
+      "description": "《TikTok 跨境实战手册》· 选品运营 · 原书第 435 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "选品运营",
+        "选品篇，TikTok 跨境选品方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-435",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-443",
+      "title": "跨境电商还靠“测品”的，早晚把自己测死",
+      "description": "《TikTok 跨境实战手册》· 选品运营 · 原书第 443 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "选品运营",
+        "选品篇，TikTok 跨境选品方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-443",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-451",
+      "title": "万字长文，TikTok 跨境达人营销方法论！",
+      "description": "《TikTok 跨境实战手册》· 达人营销 · 原书第 451 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "达人营销",
+        "达人篇，TikTok 达人营销方法论",
+        "TikTok",
+        "跨境",
+        "达人建联",
+        "Creator"
+      ],
+      "url": "knowledge/#article-451",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-473",
+      "title": "头部跨境公司，是如何做 TikTok 达人营销的？",
+      "description": "《TikTok 跨境实战手册》· 达人营销 · 原书第 473 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "达人营销",
+        "达人篇，TikTok 达人营销方法论",
+        "TikTok",
+        "跨境",
+        "达人建联",
+        "Creator"
+      ],
+      "url": "knowledge/#article-473",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-489",
+      "title": "万字长文！TikTok 欧美达人营销+广告投放方法论",
+      "description": "《TikTok 跨境实战手册》· 达人营销 · 原书第 489 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "达人营销",
+        "达人篇，TikTok 达人营销方法论",
+        "TikTok",
+        "跨境",
+        "达人建联",
+        "Creator"
+      ],
+      "url": "knowledge/#article-489",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-504",
+      "title": "关于 TikTok 达人建联的几个实操体感",
+      "description": "《TikTok 跨境实战手册》· 达人营销 · 原书第 504 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "达人营销",
+        "达人篇，TikTok 达人营销方法论",
+        "TikTok",
+        "跨境",
+        "达人建联",
+        "Creator"
+      ],
+      "url": "knowledge/#article-504",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-506",
+      "title": "你谈的是“达人合作”？他们谈的是“创作者长期生态”",
+      "description": "《TikTok 跨境实战手册》· 达人营销 · 原书第 506 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "达人营销",
+        "达人篇，TikTok 达人营销方法论",
+        "TikTok",
+        "跨境",
+        "达人建联",
+        "Creator"
+      ],
+      "url": "knowledge/#article-506",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-516",
+      "title": "【TK 达人营销】我敢说，90%的品牌都没搞懂真实种草",
+      "description": "《TikTok 跨境实战手册》· 达人营销 · 原书第 516 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "达人营销",
+        "达人篇，TikTok 达人营销方法论",
+        "TikTok",
+        "跨境",
+        "达人建联",
+        "Creator"
+      ],
+      "url": "knowledge/#article-516",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-519",
+      "title": "从千万负债到泰国类目第一，顶尖玩家拆解 TK 投放狂飙方法论",
+      "description": "《TikTok 跨境实战手册》· 广告投放 · 原书第 519 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "广告投放",
+        "投放篇，TikTok Max 投放方法论",
+        "TikTok",
+        "跨境",
+        "GMV Max",
+        "广告"
+      ],
+      "url": "knowledge/#article-519",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-530",
+      "title": "感觉 TikTok 广告没转化？可能不是它不行，是你的尺子量错了",
+      "description": "《TikTok 跨境实战手册》· 广告投放 · 原书第 530 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "广告投放",
+        "投放篇，TikTok Max 投放方法论",
+        "TikTok",
+        "跨境",
+        "GMV Max",
+        "广告"
+      ],
+      "url": "knowledge/#article-530",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-534",
+      "title": "1 条跨境素材，100 万美金，揭秘我的跨境素材方法论！",
+      "description": "《TikTok 跨境实战手册》· 素材创意 · 原书第 534 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "素材创意",
+        "内容篇，TikTok 内容创作方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-534",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-549",
+      "title": "【TK 实战复盘】当 TikTok 素材突然“猝死”，我是这样救的",
+      "description": "《TikTok 跨境实战手册》· 素材创意 · 原书第 549 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "素材创意",
+        "内容篇，TikTok 内容创作方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-549",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-555",
+      "title": "停掉“素材工厂”：我们如何在东南亚，把一条素材打爆？",
+      "description": "《TikTok 跨境实战手册》· 素材创意 · 原书第 555 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "素材创意",
+        "内容篇，TikTok 内容创作方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-555",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-559",
+      "title": "分享下我们自己一直都在用的能拿结果的内容体系",
+      "description": "《TikTok 跨境实战手册》· 素材创意 · 原书第 559 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "素材创意",
+        "内容篇，TikTok 内容创作方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-559",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-563",
+      "title": "万字长文，AI 重构内容生产，领先 99%同行！",
+      "description": "《TikTok 跨境实战手册》· 素材创意 · 原书第 563 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "素材创意",
+        "内容篇，TikTok 内容创作方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-563",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-581",
+      "title": "万字长文，因为过度迷信 AI，我做电商亏了 100 万的惨痛教训！",
+      "description": "《TikTok 跨境实战手册》· 素材创意 · 原书第 581 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "素材创意",
+        "内容篇，TikTok 内容创作方法论",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-581",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-604",
+      "title": "AI 博主把带货闭环跑通了：一个 20 天 4.38 万单的启示录",
+      "description": "《TikTok 跨境实战手册》· 实战技巧 · 原书第 604 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "实战技巧",
+        "技巧篇，这些实操 99%的人不知道",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-604",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-610",
+      "title": "中国电商血泪史：从 KOL 为王，到 KOC 矩阵稳定出单",
+      "description": "《TikTok 跨境实战手册》· 实战技巧 · 原书第 610 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "实战技巧",
+        "技巧篇，这些实操 99%的人不知道",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-610",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-618",
+      "title": "仅这一个动作，TikTok 跨境单量我翻了 20 倍！",
+      "description": "《TikTok 跨境实战手册》· 实战技巧 · 原书第 618 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "实战技巧",
+        "技巧篇，这些实操 99%的人不知道",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-618",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-620",
+      "title": "为什么你的 TikTok 短视频有播放没转化？",
+      "description": "《TikTok 跨境实战手册》· 实战技巧 · 原书第 620 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "实战技巧",
+        "技巧篇，这些实操 99%的人不知道",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-620",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-623",
+      "title": "7 天千单之后：我们如何在 TK 市场，把爆品变成“印钞品”",
+      "description": "《TikTok 跨境实战手册》· 实战技巧 · 原书第 623 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "实战技巧",
+        "技巧篇，这些实操 99%的人不知道",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-623",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-630",
+      "title": "月入百万吗？TikTok 上的一批卖家靠 AI 视频真的做到了！",
+      "description": "《TikTok 跨境实战手册》· 实战技巧 · 原书第 630 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "实战技巧",
+        "技巧篇，这些实操 99%的人不知道",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-630",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-637",
+      "title": "一个“逃兵”的自白：为什么我不把电商做大",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 637 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-637",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-654",
+      "title": "一个负债千万二次创业的跨境创业者的自白",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 654 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-654",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-664",
+      "title": "自从做了跨境，我穷得连鼠标都卖掉了",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 664 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-664",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-671",
+      "title": "看一圈下来，这些人都是去跨境当炮灰的！",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 671 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-671",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-679",
+      "title": "1.2 万字，10 个血泪教训：这些做东南亚跨境的坑你别踩！",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 679 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-679",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-696",
+      "title": "东南亚电商七年，我交了八位数学费",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 696 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-696",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-720",
+      "title": "凌晨一点的吐槽电话：寄了 60 个样品，全打了水漂",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 720 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-720",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-723",
+      "title": "做跨境最怕没资源，怕把国内那一套生搬硬套",
+      "description": "《TikTok 跨境实战手册》· 避坑指南 · 原书第 723 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "避坑指南",
+        "做跨境的血泪史与反常识，不看必吃亏",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-723",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-729",
+      "title": "入局跨境，我为什么选择做这个国家？",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 729 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-729",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-736",
+      "title": "做了跨境 100 天，踩了 10 个屎坑！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 736 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-736",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-749",
+      "title": "学跨境打法，被割韭菜还不如去拜码头！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 749 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-749",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-751",
+      "title": "做了半年跨境，我知道我最大的问题在哪里了！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 751 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-751",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-754",
+      "title": "今天跟大家聊聊，我的出海三步走",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 754 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-754",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-756",
+      "title": "我在昊霖身上，看到了跨境的失败！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 756 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-756",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-764",
+      "title": "见了数十个跨境玩家，这才是跨境真相！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 764 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-764",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-770",
+      "title": "在曼谷组局 20 人聊跨境，我总结成 1200 字！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 770 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-770",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-772",
+      "title": "越南一周行，聊聊那些商业见闻！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 772 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-772",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-774",
+      "title": "很多人，误解了 TikTok 电商！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 774 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-774",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-777",
+      "title": "心血来潮，写一篇 7000 字的跨境复盘",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 777 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-777",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-790",
+      "title": "跨境打法，我问了 100 个团队的答案！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 790 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-790",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-793",
+      "title": "做 Tiktok 跨境，一个行业惯性害了我！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 793 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-793",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-795",
+      "title": "做跨境，亏损第一，经验第二，利润第三，销量第四！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 795 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-795",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-797",
+      "title": "在一个无敌冷门城市，跨境赚 300 万是什么体验！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 797 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-797",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-800",
+      "title": "聊了 100 个做跨境的，真是奇门遁甲",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 800 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-800",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-807",
+      "title": "跨境团队，是如何在招人上夸大钱的？",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 807 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-807",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-810",
+      "title": "跨境最大的谎言，莫过于”把国内的经验在跨境再做一遍“",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 810 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-810",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-811",
+      "title": "今天，给大家分享一个品牌故事！推荐查看！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 811 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-811",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-813",
+      "title": "做成海外品牌背后，我深挖的几点创业思考！",
+      "description": "《TikTok 跨境实战手册》· 行业观察 · 原书第 813 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "行业观察",
+        "尹晨专栏，作为行业观察者如何看跨境",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-813",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-817",
+      "title": "从抖音电商到跨境出海：我的创业第二曲线探索实录",
+      "description": "《TikTok 跨境实战手册》· 创业经验 · 原书第 817 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "创业经验",
+        "尹晨自述，作为创业者我想对你说",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-817",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-837",
+      "title": "从负债百万到 GMV 破 10 亿，我没有理想",
+      "description": "《TikTok 跨境实战手册》· 创业经验 · 原书第 837 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "创业经验",
+        "尹晨自述，作为创业者我想对你说",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-837",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-842",
+      "title": "万字长文：重仓自己，是创业者最大的投资！",
+      "description": "《TikTok 跨境实战手册》· 创业经验 · 原书第 842 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "创业经验",
+        "尹晨自述，作为创业者我想对你说",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-842",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-861",
+      "title": "万字长文：关于创业，关于我的奋斗！",
+      "description": "《TikTok 跨境实战手册》· 创业经验 · 原书第 861 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "创业经验",
+        "尹晨自述，作为创业者我想对你说",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-861",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-877",
+      "title": "万字长文：见了 10 个亿级创业者，我发现我啥也不是！",
+      "description": "《TikTok 跨境实战手册》· 创业经验 · 原书第 877 页。当前仅开放目录索引。",
+      "category": "knowledge",
+      "category_label": "手册目录",
+      "tags": [
+        "创业经验",
+        "尹晨自述，作为创业者我想对你说",
+        "TikTok",
+        "跨境"
+      ],
+      "url": "knowledge/#article-877",
+      "status": "published",
+      "featured": false
     }
   ]
 }
