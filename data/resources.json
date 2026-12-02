@@ -23,16 +23,18 @@
     },
     {
       "id": "handbook-index",
-      "title": "TikTok 跨境实战手册 · 知识目录",
-      "description": "11 个专题，88 篇文章目录，覆盖入门、市场、选品、达人、投放及内容运营。当前为目录索引。",
+      "title": "TikTok 运营干货知识库",
+      "description": "按新手入门、选品运营、达人营销、广告投放、素材创作、全球市场和案例复盘组织知识内容。",
       "category": "knowledge",
       "category_label": "干货知识",
       "tags": [
         "TikTok Shop",
-        "跨境",
-        "手册",
-        "教程",
-        "知识库"
+        "TikTok Ads",
+        "GMV Max",
+        "运营干货",
+        "知识库",
+        "达人建联",
+        "选品"
       ],
       "url": "knowledge/",
       "status": "published",
@@ -1471,6 +1473,22 @@
         "跨境"
       ],
       "url": "knowledge/#article-877",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "handbook-collection",
+      "title": "TikTok 跨境实战手册（专题资料集）",
+      "description": "干货知识库中的一份专题手册：11 个专题、88 篇文章目录及首批阅读笔记。",
+      "category": "knowledge",
+      "category_label": "专题资料集",
+      "tags": [
+        "手册",
+        "跨境实战",
+        "阅读笔记",
+        "知识库"
+      ],
+      "url": "knowledge/handbook/",
       "status": "published",
       "featured": false
     }
