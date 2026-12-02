@@ -1,0 +1,17 @@
+{
+  "name": "TikTok Resource Center",
+  "name_zh": "TikTok 跨境资源中心",
+  "visibility": "public",
+  "pricing": "free",
+  "membership_required": false,
+  "categories": [
+    {"id":"knowledge","title":"干货知识","path":"knowledge/"},
+    {"id":"tools","title":"实用工具","path":"tools/"},
+    {"id":"resources","title":"资源导航","path":"resources/"},
+    {"id":"markets","title":"全球市场","path":"markets/"},
+    {"id":"updates","title":"政策资讯","path":"updates/"},
+    {"id":"creative","title":"素材资源","path":"creative/"},
+    {"id":"downloads","title":"文件模板","path":"downloads/"},
+    {"id":"ecosystem","title":"服务生态","path":"ecosystem/"}
+  ]
+}
