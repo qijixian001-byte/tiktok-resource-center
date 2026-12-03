@@ -74,4 +74,9 @@ if (handbook.status === 'fulfilled') {
     };
   }));
 }
+// Hide category filters that have no published results.
+for (const button of filters.querySelectorAll('[data-category]')) {
+  const key = button.dataset.category;
+  if (key !== 'all' && !items.some(item => item.category === key)) button.hidden = true;
+}
 render();
