@@ -39,6 +39,25 @@
       "url": "knowledge/handbook/",
       "status": "published",
       "featured": true
+    },
+    {
+      "id": "shipping-calculator",
+      "title": "TikTok 跨境运费计算器",
+      "description": "按实重或体积重、首重续重、最低收费、附加费和汇率计算跨境物流成本，并可带入保本 ROI 计算器。",
+      "category": "tools",
+      "category_label": "实用工具",
+      "tags": [
+        "运费计算",
+        "物流成本",
+        "首重续重",
+        "体积重",
+        "跨境物流",
+        "ROI"
+      ],
+      "market": "跨境",
+      "url": "tools/shipping/",
+      "status": "published",
+      "featured": true
     }
   ]
 }
