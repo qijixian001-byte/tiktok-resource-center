@@ -58,6 +58,26 @@
       "url": "tools/shipping/",
       "status": "published",
       "featured": true
+    },
+    {
+      "id": "gmv-max-playbook",
+      "title": "GMV Max 实战投放手册",
+      "description": "涵盖 ROI 与预算调控、人群模型、素材策略、Product GMV Max 操作流程、素材授权及常见问题。",
+      "category": "knowledge",
+      "category_label": "干货知识",
+      "tags": [
+        "GMV Max",
+        "ROI",
+        "预算",
+        "素材优化",
+        "Product GMV Max",
+        "广告投放",
+        "达人素材"
+      ],
+      "market": "TikTok Shop",
+      "url": "knowledge/gmv-max-playbook/",
+      "status": "published",
+      "featured": false
     }
   ]
 }
