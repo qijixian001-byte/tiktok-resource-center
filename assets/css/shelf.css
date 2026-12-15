@@ -1,0 +1,10 @@
+#library{display:flex;gap:6px;margin:20px 0;flex-wrap:wrap}
+#library button,.keep,.clear-log{padding:10px 14px;background:#f1f6f8;color:#28505d;border:none;border-radius:9px;font:inherit;font-size:14px;cursor:pointer}
+#library button[aria-pressed=true],.keep[aria-pressed=true]{background:#096d73;color:white}
+#shelf a{display:block;padding:16px;border-bottom:1px solid #e6edf1;line-height:1.55}
+#shelf a:hover,#shelf a:focus-visible{background:#f1f8f8}
+#shelf small{display:block;margin-bottom:4px}
+#reader .keep{margin:15px 0 0}
+#reader .related{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+#reader .related a{width:auto;font-size:13px;padding:7px 10px;color:#066b72;background:#edf7f8;overflow-wrap:anywhere}
+@media(max-width:480px){#library button{padding:10px 9px;font-size:13px}}

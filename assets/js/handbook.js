@@ -150,6 +150,9 @@ function showReader(book) {
   if (next) neighbours.append(link('下一篇 · ' + next.title, '../../../' + readerLink(next.id)));
   document.getElementById('kb-status').hidden = true;
   document.getElementById('kb-reader').hidden = false;
+  const tools = document.createElement('div');
+  reader.querySelector('h1').after(tools);
+  window.trackReading?.(tools,'handbook/read/?p='+article.id,article.title);
   trackProgress(reader, article.id);
   showFragment();
 }

@@ -1,0 +1,28 @@
+.sea{max-width:1192px;margin:auto;padding:0 32px 40px}
+.trail,.sea footer{font-size:13px;color:#617387;line-height:1.9;padding:23px 0}
+.banner{background:linear-gradient(116deg,#112438 5%,#123844 64%,#075e64);border-radius:21px;color:white;display:flex;justify-content:space-between;align-items:center;padding:32px 5%;overflow:hidden}
+.banner svg{width:37%;max-width:350px}.banner small,#reader small{font-size:11px;letter-spacing:.14em;font-weight:700;color:#77ebe0}
+.banner h1{font-size:clamp(30px,3.6vw,48px);line-height:1.25;margin:12px 0;letter-spacing:-.04em;color:white}.banner h1 span{color:#74ebda;margin-left:.27em}
+.banner p{font-size:15px;color:#d1e5ed;margin:0 0 24px;line-height:1.8}.banner a,#reader a{display:inline-flex;color:#123344;background:#82f1df;border-radius:10px;padding:12px 19px;font-weight:700;font-size:14px}
+.topline,.grouphead,.entry .bottom,.entry .meta{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.topline{margin:35px 0 17px}.topline h2{font-size:25px;margin:0}.topline span{font-size:14px;font-weight:400;color:#63758a}
+.topline label{display:flex;align-items:center;gap:10px;border:1px solid #d8e1e8;border-radius:12px;padding:0 15px;color:#65768b;width:340px}.topline label:focus-within{border-color:#07838a;box-shadow:0 0 0 3px #07838a1c}
+.topline input{border:0;outline:0;min-width:0;flex:1;padding:12px 0;font:inherit;font-size:14px}
+.choices{display:flex;gap:7px;flex-wrap:wrap}.choices button,#empty button{background:#f2f5f8;color:#425469;border:0;border-radius:9px;padding:10px 15px;font:inherit;font-size:14px;cursor:pointer}
+.choices button[aria-pressed=true]{background:#172638;color:white}.choices button:hover{box-shadow:inset 0 0 0 1px #68b7b4}
+.grouphead{justify-content:flex-start;margin:31px 0 14px}.grouphead b{font-size:13px;color:#066b72;background:#dff6f2;border-radius:8px;padding:6px 9px}.grouphead h3{font-size:19px;margin:0}.grouphead span{font-size:13px;color:#687a8c}
+.gridsea{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.entry{display:flex;flex-direction:column;padding:21px;border:1px solid #dce5ec;border-radius:16px;transition:.18s;background:white;color:#172638;overflow-wrap:anywhere}
+.entry:hover,.entry:focus-visible{border-color:#52afa9;box-shadow:0 7px 25px #16354a12;transform:translateY(-2px)}
+.entry .meta{justify-content:flex-start;font-size:12px;color:#577086}.meta em{background:#fff4e3;color:#89520f;font-style:normal;padding:2px 6px;border-radius:5px}
+.entry h4{font-size:18px;margin:13px 0 8px;line-height:1.5}.entry p,#reader p{font-size:14px;color:#52657a;line-height:1.8;margin:0 0 18px}
+.entry .bottom{margin-top:auto;border-top:1px solid #edf1f4;padding-top:14px;font-size:12px;color:#647589}.bottom strong,#reader small{color:#06736f}.bottom strong{font-size:13px}
+#reader{margin:auto;border:0;padding:32px;width:min(92%,540px);border-radius:20px;color:#172638;max-height:90dvh}
+#reader::backdrop{background:#0e233a88;backdrop-filter:blur(4px)}body:has(#reader[open]){overflow:hidden}
+#closeDoc{position:absolute;right:18px;top:16px;border:0;background:#eff4f6;border-radius:50%;font-size:23px;width:34px;height:34px;cursor:pointer}
+#reader h2{font-size:23px;margin:18px 0 10px;line-height:1.4;overflow-wrap:anywhere}#reader aside{background:#edf9f7;padding:16px;border-radius:11px;font-size:14px;line-height:1.8}#reader aside b{display:block;color:#066b72}
+#reader .note{font-size:12px;margin:18px 0}#reader a{background:#076e73;color:white;width:100%;justify-content:center}
+#empty{text-align:center;padding:56px 0}.sea footer{margin-top:28px;border-top:1px solid #edf1f4}
+@media(max-width:950px){.gridsea{grid-template-columns:repeat(2,minmax(0,1fr))}.banner svg{width:30%}}
+@media(max-width:680px){.sea{padding:0 16px 24px}.banner{padding:25px 20px;position:relative}.banner svg{display:none}.banner p{font-size:14px}.banner small{font-size:10px}.topline{align-items:stretch;flex-direction:column;margin-top:23px}.topline label{width:100%}.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.choices button{font-size:12px;padding:10px 0}.gridsea{grid-template-columns:1fr;gap:12px}.entry{padding:17px}.trail{font-size:12px;padding:15px 0}#reader{padding:25px 20px}.grouphead span{display:none}}.site-header .header-search{width:auto;min-width:82px;padding:0 12px;white-space:nowrap}
+@media(max-width:680px){.banner p{max-width:20em;text-wrap:balance}.site-header .brand-name small{font-size:10px}.site-header .brand-name strong{font-size:14px}}
